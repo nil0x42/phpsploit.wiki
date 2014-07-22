@@ -25,6 +25,22 @@ please observe the following guidelines and conventions.**
     attacker side, while the php payload (*.php) is dynamically loaded
     in HTTP requests designed to the target server.
 
+-------------------------------------------------------------------------------
+#### *Special note* ####
+*Assuming that the API documentation is currently incomplete on the wiki,
+consider reading existing plugins to see how they are implemented.*
 
+A special debugging core control tool is also available in order
+to get API documentation from python docstrings:
+
+```python
+phpsploit > corectl python-console
+
+Phpsploit corectl: python console interpreter
+>>> import api
+>>> print(api.plugin.name)
+plugin_example
+>>> help(api)
+```
 
 [PEP8 convention]: http://legacy.python.org/dev/peps/pep-0008
