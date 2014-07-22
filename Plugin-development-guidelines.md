@@ -37,6 +37,7 @@ to get API documentation from python docstrings:
 phpsploit > corectl python-console
 
 Phpsploit corectl: python console interpreter
+
 >>> import api
 >>> print(api.plugin.name)
 plugin_example
