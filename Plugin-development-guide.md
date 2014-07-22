@@ -1,4 +1,3 @@
-### Plugin development guidelines ###
 **If you plain to develop a plugin for inclusion in a future release,
 please observe the following guidelines and conventions.**
 
