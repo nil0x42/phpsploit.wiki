@@ -12,15 +12,15 @@ please observe the following guidelines and conventions.**
 - **Never use a PHP function that appeared after PHP 4.3.0 in the payload**
 
     Considering recent statistics, PHP versions below 4.3.0 are extremely rare.
-    Therefore, the framework should work with most of webservers running PHP,
-    so keeping the minimum supported version to 4.3.0 is the minimum we can do.
+    Thus, assuming that the framework aims to work with most of PHP webservers,
+    remaining compatible with PHP version 4.3.0 is the least we can do.
 
 
 - **Privilegiate a small PHP payload, and a bigger python code.**
 
-    This way, the plugin maximises its chances to be executable in a single
-    request, event with drastical server limitations.
-    Keep in mind the the python plugin code (plugin.py) is executed from
+    This way, the plugin maximises its chances to be correctly executed
+    in a single request, even with drastical server limitations.
+    Keep in mind that the python plugin code (plugin.py) is executed from
     attacker side, while the php payload (*.php) is dynamically loaded
     in HTTP requests designed to the target server.
 
