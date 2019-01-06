@@ -22,16 +22,15 @@ please observe the following guidelines and conventions.**
     in a single request, even with drastical server limitations.
     Keep in mind that the python plugin code (plugin.py) is executed from
     attacker side, while the php payload (*.php) is dynamically loaded
-    in HTTP requests designed to the target server.
+    in HTTP requests, and executed on target server.
 
 -------------------------------------------------------------------------------
-#### *Special note* ####
+#### Special note: ####
 *Assuming that the API documentation is currently incomplete on the wiki,
 consider reading existing plugins to see how they are implemented.*
 
-A special debugging core control tool is also available in order
-to get API documentation from python docstrings:
-
+Phpsploit integrates a python console, very useful to
+browse the inernal API:
 ```python
 phpsploit > corectl python-console
 
