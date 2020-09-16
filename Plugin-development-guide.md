@@ -1,5 +1,5 @@
 # :book: Coding style
-_If you plain to write a plugin for phpsploit,
+_If you plan to write a plugin for phpsploit,
 please observe the following guidelines and conventions._
 
 ### :small_orange_diamond: Respect the [PEP8 convention] while writing python
