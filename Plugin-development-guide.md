@@ -84,6 +84,25 @@ so you don't need to restart phpsploit each time you make a change.
 It contains multiple tools very useful to write a plug-in.
 I **heavily recommend** to run `help corectl` from phpsploit for further info.
 
+### :small_orange_diamond: Increase verbosity
+In phpsploit, verbose outputs (lines starting with `[#]`) are hidden by default.
+Therefore, they might be useful to get more informations for dev and debug.
+
+Use `set VERBOSITY True` to enable it.
+
+Example:
+```py
+phpsploit > lrun pwd
+/tmp
+phpsploit > set VERBOSITY True
+[#] CMD('set' 'VERBOSITY' 'True'): Returned 0
+phpsploit > lrun pwd
+[#] CMD('lrun' 'pwd'): Running...
+/tmp
+[#] CMD('lrun' 'pwd'): Returned 0
+phpsploit >
+```
+
 ------------------
 # Example *(`rmdir` plugin)*:
 
